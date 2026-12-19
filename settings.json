@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "donibool.aternos.me:31557",
-    "port": 31557,
+    "ip": "",
+    "port": ,
     "version": "",
     "try-creative": false
   },
